@@ -18,5 +18,3 @@ Any free/paid assets used can be found in the PlaceHolders/ThirdParty folder
 
 If playing in editor you may notice upon exit a null reference that refers to the cut save/load system, 
 it does not affect anything as the file is not created so a new game is started each time instead
-
-I am aware some of the code is bad and I can have fun knowing I probably won't go back to this to fix it
